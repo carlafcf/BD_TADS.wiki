@@ -1,16 +1,16 @@
-# Criação de um novo projeto
+### Criação de um novo projeto
 
 `django-admin startproject nome_do_projeto`
 
 Cria um novo projeto no diretório atual.
 
-# Execução do servidor
+### Execução do servidor
 
 `python manage.py runserver`
 
 Executa o servido local.
 
-# Criação de uma nova aplicação
+### Criação de uma nova aplicação
 
 `python manage.py startapp nome_da_aplicacao`
 
