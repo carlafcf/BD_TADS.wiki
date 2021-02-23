@@ -8,25 +8,27 @@ O seguinte passo-a-passo considera que você já possui o MySQL instalado na sua
 2. Abra o shell do mysql (no caso do MacOS é a partir do comando `mysql -uroot`)
 3. Crie um banco de dados
 
-`create database nome_banco_dados;`
+ `create database nome_banco_dados;`
 
 4. Crie um usuario e dê a ele privilégios de superusuário
 
-> `create user nome_usuario identified by 'senha_usuario';`
+ `create user nome_usuario identified by 'senha_usuario';`
 
-> `grant all on nome_banco_dados.* to 'nome_usuario'@'%';`
+ `grant all on nome_banco_dados.* to 'nome_usuario'@'%';`
 
-> `flush privileges;`
+ `flush privileges;`
 
 5. Alterar o aquivo `settings.py` no diretório raiz do projeto, na parte de DATABASES:
->`'default': {`
->`        'ENGINE': 'django.db.backends.mysql',`
->`        'NAME': 'nome_banco_dados',`
->`        'USER': 'nome_usuario',`
->`        'PASSWORD': 'senha_usuario',`
->`        'HOST': 'localhost',`
->`        'PORT': '3306',`
->`    }`
+```
+'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'nome_banco_dados',
+        'USER': 'nome_usuario',
+        'PASSWORD': 'senha_usuario',
+        'HOST': 'localhost',
+        'PORT': '3306',
+    }
+```
 
 ### Migração das tabelas para o banco de dados
 
