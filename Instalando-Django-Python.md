@@ -9,8 +9,11 @@ No Django utilizamos ambientes virtuais para executar aplicações. Os ambientes
 ## Comandos importantes
 
 `conda create --name nome_do_ambiente_virtual python`
+
 `conda activate nome_do_ambiente_virtual`
+
 `pip install django`
+
 `conda deactivate nome_do_ambiente_virtual`
 
 
